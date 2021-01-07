@@ -1,0 +1,1 @@
+Der Telegrambot läuft auf einem Uberspace als supervisiord-service.
