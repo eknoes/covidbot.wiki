@@ -28,3 +28,6 @@ Wir verwenden die folgenden Bibliotheken:
 * [tornado](http://www.tornadoweb.org/), Apache Software License, Copyright (c) 2021 Facebook
 * [tzlocal](https://github.com/regebro/tzlocal), MIT License (MIT), Copyright (c) 2021 Lennart Regebro
 * [urllib3](https://urllib3.readthedocs.io/), MIT License (MIT), Copyright (c) 2021 Andrey Petrov
+
+## Logo
+Das Coronavirus in unserem Logo stammt von [Becris.](https://www.iconfinder.com/icons/5729669/coronavirus_flu_influenza_mers_sars_virus_covid-19_corona_corona_virus_icon) und ist [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) lizensiert.
