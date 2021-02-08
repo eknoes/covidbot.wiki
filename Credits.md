@@ -11,7 +11,7 @@ Wir verwenden die folgenden Bibliotheken:
 * [aiohttp](https://github.com/aio-libs/aiohttp), Apache Software License (Apache 2)
 * [anyio](https://pypi.org/project/anyio)
 * [Advanced Python Scheduler (APScheduler)](https://github.com/agronholm/apscheduler), MIT License (MIT), Copyright (c) 2021 Alex Grönholm
-* async-[timeout](https://pypi.org/project/timeout)
+* [async-timeout](https://pypi.org/project/async-timeout)
 * [attrs](https://pypi.org/project/attrs)
 * [certifi](https://github.com/certifi/python-certifi), Mozilla Public License 2.0 (MPL 2.0), Copyright (c) 2021 Kenneth Reitz
 * [cffi](https://cffi.readthedocs.io/en/latest/), MIT License (MIT), Copyright (c) 2021 Armin Rigo, Maciej Fijalkowski
@@ -35,7 +35,7 @@ Wir verwenden die folgenden Bibliotheken:
 * [pycparser](https://github.com/eliben/pycparser), BSD License (BSD), Copyright (c) 2021 Eli Bendersky
 * [pyflakes](https://github.com/PyCQA/pyflakes), MIT License (MIT), Copyright (c) 2021 A lot of people
 * [pyparsing](https://pypi.org/project/pyparsing)
-* python-[dateutil](https://pypi.org/project/dateutil)
+* [python-dateutil](https://pypi.org/project/python-dateutil)
 * [python-telegram-bot](https://python-telegram-bot.org/), GNU Lesser General Public License v3 (LGPLv3), Copyright (c) 2021 Leandro Toledo
 * [pytz](http://pythonhosted.org/pytz), MIT License (MIT), Copyright (c) 2021 Stuart Bishop
 * [requests](https://requests.readthedocs.io/), Apache Software License (Apache 2.0), Copyright (c) 2021 Kenneth Reitz
@@ -45,7 +45,7 @@ Wir verwenden die folgenden Bibliotheken:
 * [sniffio](https://pypi.org/project/sniffio)
 * threema.[gateway](https://pypi.org/project/gateway)
 * [tornado](http://www.tornadoweb.org/), Apache Software License, Copyright (c) 2021 Facebook
-* typing-[extensions](https://pypi.org/project/extensions)
+* [typing-extensions](https://pypi.org/project/typing-extensions)
 * [tzlocal](https://github.com/regebro/tzlocal), MIT License (MIT), Copyright (c) 2021 Lennart Regebro
 * [urllib3](https://urllib3.readthedocs.io/), MIT License (MIT), Copyright (c) 2021 Andrey Petrov
 * [wrapt](https://pypi.org/project/wrapt)
