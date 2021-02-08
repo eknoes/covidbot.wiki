@@ -2,7 +2,7 @@
 Damit wir Dich auf auf den verschiedenen Messengern mit dem CovidInzidenzBot mit Infos versorgen können, verarbeiten sowohl wir als auch jeweils die Messengerdienste personenbezogene Daten von dir.
 ## Telegram
 ### Datenverarbeitung durch uns
-Wenn Du Dich für unseren CovidInzidenzBot angemeldet hast, haben wir grundsätzlich Zugriff auf einige von Dir bei Telegram in deinem Profil hinterlegten Daten, wie bspw. Deine Handynummer – sofern Du dies nicht durch Deine Privatsphäreeinstellungen unterbunden hast –, Deinen hinterlegten Vor- und Nachnamen sowie Dein Profilbild. Wir verarbeiten jedoch ausschließlich Deinen Vor- bzw. Nachnamen, um Dich in unseren Nachrichten persönlich ansprechen zu können sowie einen "Telegram-Identifier", um dir Nachrichten zustellen zu können. Deine Telefonnummern, wie auch andere Daten aus deinem Profil, verwenden wir nicht.
+Wenn Du Dich für unseren CovidInzidenzBot angemeldet hast, haben wir grundsätzlich Zugriff auf einige von Dir bei Telegram in deinem Profil hinterlegten Daten, wie bspw. Deine Handynummer – sofern Du dies nicht durch Deine Privatsphäreeinstellungen unterbunden hast –, Deinen hinterlegten Vor- und Nachnamen sowie Dein Profilbild. Wir verarbeiten jedoch ausschließlich Deinen Vor- bzw. Nachnamen, um Dich in unseren Nachrichten persönlich ansprechen zu können sowie einen "Telegram-Identifier", um dir Nachrichten zustellen zu können. Deine Telefonnummer, wie auch andere Daten aus deinem Profil, verwenden wir nicht.
 
 Außerdem speichern und verarbeiten wir die Orte, die Du im CovidInzidenzBot abonniert hast, um Dir für diese die gewünschten Informationen anzuzeigen, sowie die Nachrichten, die Du an den CovidInzidenzBot versendest, um darauf reagieren und insbesondere die gewünschten Einstellungen vornehmen zu können.
 
@@ -66,7 +66,7 @@ Zweck und Umfang der Datenerhebung durch Threema sowie die dortige weitere Verar
 
 ## Signal
 ### Datenverarbeitung durch uns
-Wenn Du Dich für unseren CovidInzidenzBot angemeldet hast, haben wir grundsätzlich Zugriff auf einige von Dir bei Signal in deinem Profil hinterlegten Daten, wie bspw. Deine Handynummer, Deinen hinterlegten Vor- und Nachnamen sowie Dein Profilbild. Wir verarbeiten jedoch ausschließlich Deinen Vor- bzw. Nachnamen, um Dich in unseren Nachrichten persönlich ansprechen zu können sowie zur Zustellung der Nachrichten deinen "Signal-Identifier". Deine Telefonnummer verarbeiten wir, wie auch andere Informationen in deinem Signal-Profil, aus Datenschutzgründen nicht.
+Wenn Du Dich für unseren CovidInzidenzBot angemeldet hast, haben wir grundsätzlich Zugriff auf einige von Dir bei Signal in deinem Profil hinterlegten Daten, wie bspw. Deine Handynummer, Deinen hinterlegten Vor- und Nachnamen sowie Dein Profilbild. Wir verarbeiten jedoch ausschließlich Deinen Vor- bzw. Nachnamen, um Dich in unseren Nachrichten persönlich ansprechen zu können sowie zur Zustellung der Nachrichten deinen "Signal-Identifier" und deine bei Signal hinterlegte Telefonnummer. Andere Informationen aus deinem Signal-Profil verarbeiten wir nicht.
 
 Außerdem speichern und verarbeiten wir die Orte, die Du im CovidInzidenzBot abonniert hast, um Dir für diese die gewünschten Informationen anzuzeigen, sowie die Nachrichten, die Du an den CovidInzidenzBot versendest, um darauf reagieren und insbesondere die gewünschten Einstellungen vornehmen zu können.
 
