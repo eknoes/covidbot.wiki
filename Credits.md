@@ -43,13 +43,13 @@ Wir verwenden die folgenden Bibliotheken:
 * [Shapely](https://pypi.org/project/Shapely), BSD License (BSD), Copyright (c) 2007, Sean C. Gillies
 * [six](https://github.com/benjaminp/six), MIT License (MIT), Copyright (c) 2021 Benjamin Peterson
 * [sniffio](https://pypi.org/project/sniffio), Apache Software License, MIT License (MIT -or- Apache License 2.0), 
-* [threema.gateway](https://pypi.org/project/gateway)
+* [threema.gateway](https://pypi.org/project/threema.gateway/), MIT License,  
 * [tornado](http://www.tornadoweb.org/), Apache Software License, Copyright (c) 2021 Facebook
-* [typing-extensions](https://pypi.org/project/typing-extensions)
+* [typing-extensions](https://pypi.org/project/typing-extensions), Python Software Foundation License (PSF), 
 * [tzlocal](https://github.com/regebro/tzlocal), MIT License (MIT), Copyright (c) 2021 Lennart Regebro
 * [urllib3](https://urllib3.readthedocs.io/), MIT License (MIT), Copyright (c) 2021 Andrey Petrov
-* [wrapt](https://pypi.org/project/wrapt)
-* [yarl](https://pypi.org/project/yarl)
+* [wrapt](https://pypi.org/project/wrapt), BSD License, Copyright (c) 2013-2019, Graham Dumpleton
+* [yarl](https://pypi.org/project/yarl), Apache Software License, Copyright 2016-2018, Andrew Svetlov and aio-libs team
 
 ## Logo
 Das Coronavirus in unserem Logo stammt von [Becris.](https://www.iconfinder.com/icons/5729669/coronavirus_flu_influenza_mers_sars_virus_covid-19_corona_corona_virus_icon) und ist [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) lizensiert.
